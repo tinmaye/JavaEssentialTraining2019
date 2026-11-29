@@ -39,6 +39,7 @@ public class Main {
         var bolean =scanner.nextBoolean();// Captures true/false (case-insensitive) into a boolean
         System.out.println(bolean);//Prints true or false
         
+        // Closes Scanner to free system input resources
         scanner.close();
     }
 }
