@@ -9,7 +9,7 @@ public class Main {
         // Scanner reads user input from the keyboard (System.in) and converts it into Java types
         var sc =new Scanner(System.in);
         // --- BLOCK 1: Read First Decimal Number ---  
-        System.out.print("Enter a numeric value: ");// print() keeps cursor on the same line
+        System.out.println("Enter a numeric value: ");// print() keeps cursor on the same line
         var d1 = sc.nextDouble(); //Reads first decimal (inferred as double)
 
         // --- BLOCK 2: Read Second Decimal Number ---
